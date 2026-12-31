@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/blob/main/docs/troubleshooting.md
+    about: Answers to the most common problems. Please look here first.
+  - name: A problem with the modpack itself
+    url: https://github.com/eslithquinn-ux/Nimmerland-Modpack
+    about: If the problem is also there without the mods from this page, it belongs to the Nimmerland SMP modpack.

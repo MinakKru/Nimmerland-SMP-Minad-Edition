@@ -1,0 +1,252 @@
+{
+  "cobblemon-looks": {
+    "mixins": [
+      "cobblemon.PosableStateMixin",
+      "cobblemon.VaryingRenderableResolverMixin"
+    ],
+    "tested": {
+      "cobblemon": {
+        "com.cobblemon.mod.common.client.render.VaryingRenderableResolver": "f0149546ef136ae1",
+        "com.cobblemon.mod.common.client.render.ModelAssetVariation": "05b4bac257de491a",
+        "com.cobblemon.mod.common.client.render.models.blockbench.PosableState": "e528bf67e9ddbbe2",
+        "com.cobblemon.mod.common.client.render.models.blockbench.repository.VaryingModelRepository": "df1a18e45aca6b96"
+      }
+    }
+  },
+  "cobblemon-parts": {
+    "mixins": [
+      "cobblemon.ModelPartTransformationMixin"
+    ],
+    "tested": {
+      "cobblemon": {
+        "com.cobblemon.mod.common.client.render.models.blockbench.pose.ModelPartTransformation": "92f8756802c3e866",
+        "com.cobblemon.mod.common.api.molang.SingleExpression": "4861a5edddb5a8c2",
+        "com.cobblemon.mod.common.util.MoLangExtensionsKt": "64b4622640576767",
+        "com.bedrockk.molang.ast.NumberExpression": "1cab81292ced76bf",
+        "com.bedrockk.molang.ast.BooleanExpression": "4eb94cfdb082e996",
+        "com.bedrockk.molang.runtime.MoLangRuntime": "6ae0d75f6e3f20aa",
+        "com.bedrockk.molang.runtime.value.DoubleValue": "8240778b3769d876"
+      }
+    }
+  },
+  "cobblemon-calculations": {
+    "mixins": [
+      "cobblemon.StringHolderMixin",
+      "cobblemon.MoLangExtensionsKtMixin"
+    ],
+    "tested": {
+      "cobblemon": {
+        "com.cobblemon.mod.common.util.MoLangExtensionsKt": "64b4622640576767",
+        "com.bedrockk.molang.StringHolder": "e2f2fa1fcf982e6f",
+        "com.bedrockk.molang.ast.ArrayAccessExpression": "ca8439ff8ef01c3d",
+        "com.bedrockk.molang.ast.AssignExpression": "f341345c0b3a9180",
+        "com.bedrockk.molang.ast.BinaryOpExpression": "5d61a79d3f8ba83b",
+        "com.bedrockk.molang.ast.BooleanExpression": "4eb94cfdb082e996",
+        "com.bedrockk.molang.ast.BooleanNotExpression": "9c5118a65ebf879d",
+        "com.bedrockk.molang.ast.BreakExpression": "9035b7a6eaa24df6",
+        "com.bedrockk.molang.ast.ContinueExpression": "50c9bb6a98f92a08",
+        "com.bedrockk.molang.ast.ForEachExpression": "59299ead43293aa5",
+        "com.bedrockk.molang.ast.FuncCallExpression": "ee75a8b0055da399",
+        "com.bedrockk.molang.ast.LoopExpression": "9a30f60825941de8",
+        "com.bedrockk.molang.ast.NameExpression": "9cc954569b068609",
+        "com.bedrockk.molang.ast.NumberExpression": "1cab81292ced76bf",
+        "com.bedrockk.molang.ast.ReturnExpression": "0f5aac8000a43ac2",
+        "com.bedrockk.molang.ast.StatementExpression": "aa4f2dd1529d360a",
+        "com.bedrockk.molang.ast.StringExpression": "9fc11f44de2842a2",
+        "com.bedrockk.molang.ast.TernaryExpression": "d5225f7da67792ce",
+        "com.bedrockk.molang.ast.ThisExpression": "e63fa89045b19e8a",
+        "com.bedrockk.molang.ast.UnaryMinusExpression": "4040426b362ec291",
+        "com.bedrockk.molang.ast.UnaryPlusExpression": "6209cf1d4d6fbb83",
+        "com.bedrockk.molang.ast.binaryop.ArrowExpression": "9d39858bef2bb307",
+        "com.bedrockk.molang.ast.binaryop.BooleanAndExpression": "2baf8c7b7140a7e1",
+        "com.bedrockk.molang.ast.binaryop.BooleanOrExpression": "445f3fbc45e22137",
+        "com.bedrockk.molang.ast.binaryop.CoalesceExpression": "6203215222660d99",
+        "com.bedrockk.molang.ast.binaryop.DivideExpression": "52d9115683ca748d",
+        "com.bedrockk.molang.ast.binaryop.EqualExpression": "6923bdfc7f7c0f4e",
+        "com.bedrockk.molang.ast.binaryop.GreaterExpression": "da81f043adcdd873",
+        "com.bedrockk.molang.ast.binaryop.GreaterOrEqualExpression": "4f38e03b8724a5ea",
+        "com.bedrockk.molang.ast.binaryop.MinusExpression": "bbe3cccb4b40f18f",
+        "com.bedrockk.molang.ast.binaryop.NotEqualExpression": "dacea3a64a90d49c",
+        "com.bedrockk.molang.ast.binaryop.PlusExpression": "edc1d500d46c8462",
+        "com.bedrockk.molang.ast.binaryop.PowExpression": "bd5813c20fdfcf53",
+        "com.bedrockk.molang.ast.binaryop.SmallerExpression": "8971ca6d757434c8",
+        "com.bedrockk.molang.ast.binaryop.SmallerOrEqualExpression": "64f0130887913d38",
+        "com.bedrockk.molang.runtime.MoLangEnvironment": "df93ab4adc6e141b",
+        "com.bedrockk.molang.runtime.MoLangMath": "b7dff8f55b65fbbd",
+        "com.bedrockk.molang.runtime.MoLangMath$1": "e07ab8f70b48d119",
+        "com.bedrockk.molang.runtime.MoLangRuntime": "6ae0d75f6e3f20aa",
+        "com.bedrockk.molang.runtime.MoParams": "ac6961314015691c",
+        "com.bedrockk.molang.runtime.MoScope": "e8442c44eb53d251",
+        "com.bedrockk.molang.runtime.struct.ArrayStruct": "1b9b5a65140e06de",
+        "com.bedrockk.molang.runtime.struct.ContextStruct": "567fadb64d56c702",
+        "com.bedrockk.molang.runtime.struct.MoStruct": "6ea217478aff1eb4",
+        "com.bedrockk.molang.runtime.struct.QueryStruct": "2b418802d1c6290b",
+        "com.bedrockk.molang.runtime.struct.VariableStruct": "4cb938c7cd19f403",
+        "com.bedrockk.molang.runtime.value.DoubleValue": "8240778b3769d876",
+        "com.bedrockk.molang.runtime.value.MoValue": "5679406f13361e0a",
+        "com.bedrockk.molang.runtime.value.StringValue": "1f86744e7b0c13cc"
+      }
+    }
+  },
+  "footprint-boxes": {
+    "mixins": [
+      "softimprints.ModelContactCaptureSessionMixin",
+      "softimprints.ModelContactSnapshotMixin",
+      "softimprints.ModelContactMeshVertexConsumerMixin",
+      "softimprints.ModelContactAreaAdapterBoxesMixin",
+      "minecraft.ModelPartCubeMixin"
+    ],
+    "tested": {
+      "softimprints": {
+        "com.nine.softimprints.core.contact.model.area.ModelContactAreaAdapter": "c40eeb0bf2e5541b",
+        "com.nine.softimprints.core.contact.model.capture.ModelContactCaptureSession": "4c5a65b3b6dfd0d2",
+        "com.nine.softimprints.core.contact.model.capture.ModelContactMeshVertexConsumer": "6e98c5cfa5a7beef",
+        "com.nine.softimprints.core.contact.model.capture.DiscardingVertexConsumer": "96a65170e8e0059f",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshot": "74bd9e1d388a9bf3",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshotBox": "7091c56159174f6f",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshotStore": "bc2b077f52925cde",
+        "com.nine.softimprints.core.contact.model.ModelContactSnapshotCache": "51b099da813c0c50",
+        "com.nine.softimprints.core.contact.model.ModelContactResolver": "3f31f9d3704edb9e"
+      },
+      "nimmermore": {
+        "dev.nimmermore.mixin.ModelCubeFaceUvMixin": "a35d3f08ac8a457f",
+        "dev.nimmermore.mixin.ModelPartCutMixin": "4994078ed424b8e9",
+        "dev.nimmermore.mixin.LayerCutMixin": "9243feb58513e1e4",
+        "dev.nimmermore.client.FaceUvRenderer": "dfb97e0995169aed",
+        "dev.nimmermore.client.LayerCut": "df16f5ca44633502"
+      }
+    }
+  },
+  "footprint-cells": {
+    "mixins": [
+      "softimprints.ModelContactAreaAdapterSearchMixin"
+    ],
+    "tested": {
+      "softimprints": {
+        "com.nine.softimprints.core.contact.model.area.ModelContactAreaAdapter": "c40eeb0bf2e5541b",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshotBox": "7091c56159174f6f"
+      }
+    }
+  },
+  "footprint-settings": {
+    "mixins": [
+      "softimprints.ConfigValueMixin"
+    ],
+    "tested": {
+      "softimprints": {
+        "com.nine.softimprints.config.ConfigValue": "c2dc9a4c8975662e",
+        "com.nine.softimprints.config.option.ConfigSection": "40291642773a53df"
+      }
+    }
+  },
+  "footprint-ground": {
+    "mixins": [
+      "softimprints.ModelContactAreaAdapterGroundMixin",
+      "softimprints.ModelContactSnapshotCacheMixin",
+      "softimprints.FirstPersonContactCapturerGroundMixin"
+    ],
+    "tested": {
+      "softimprints": {
+        "com.nine.softimprints.core.contact.model.area.ModelContactAreaAdapter": "c40eeb0bf2e5541b",
+        "com.nine.softimprints.core.contact.model.ModelContactResolver": "3f31f9d3704edb9e",
+        "com.nine.softimprints.core.contact.model.ModelContactSnapshotCache": "51b099da813c0c50",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshot": "74bd9e1d388a9bf3",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshotBox": "7091c56159174f6f",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshotStore": "bc2b077f52925cde",
+        "com.nine.softimprints.core.contact.model.capture.ModelContactCaptureDriver": "e507bdd7e0f2e089",
+        "com.nine.softimprints.core.contact.model.render.FirstPersonContactCapturer": "1978df2c7914b343",
+        "com.nine.softimprints.core.contact.bounds.CompositeContactShape": "7a27c4da50ba1edd",
+        "com.nine.softimprints.core.contact.bounds.ContactBounds": "af0fd5996f685392",
+        "com.nine.softimprints.core.contact.util.ProfileShapesResolver": "273cdb8bbacd4de8",
+        "com.nine.softimprints.core.ImprintProcessor": "78ea75d9982c38a7",
+        "com.nine.softimprints.core.tick.ImprintTickHandler": "c4b87b0f29513ab0",
+        "com.nine.softimprints.core.track.ImprintEntityTracker": "3484c5161926b825",
+        "com.nine.softimprints.core.track.ImprintEntityTracker$StampState": "4532ed539476e612",
+        "com.nine.softimprints.mixin.feature.model.LivingEntityRendererMixin": "b1291c50712898ae",
+        "com.nine.softimprints.profile.ImprintProfiles": "07b58c71ad0d2d5e",
+        "com.nine.softimprints.profile.resolver.ProfileResolveIndex": "07c3df7698848143",
+        "com.nine.softimprints.profile.util.ProfileSurfaceMatcher": "2a0724fb7e5bc72a"
+      }
+    }
+  },
+  "own-footprints": {
+    "mixins": [
+      "softimprints.FirstPersonContactCapturerMixin"
+    ],
+    "tested": {
+      "softimprints": {
+        "com.nine.softimprints.core.contact.model.render.FirstPersonContactCapturer": "1978df2c7914b343",
+        "com.nine.softimprints.core.contact.model.ModelContactSnapshotCache": "51b099da813c0c50",
+        "com.nine.softimprints.core.contact.model.capture.ModelContactCaptureDriver": "e507bdd7e0f2e089",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshot": "74bd9e1d388a9bf3",
+        "com.nine.softimprints.core.track.ImprintEntityTracker": "3484c5161926b825",
+        "com.nine.softimprints.core.tick.ImprintTickHandler": "c4b87b0f29513ab0",
+        "com.nine.softimprints.core.contact.model.ModelContactResolver": "3f31f9d3704edb9e",
+        "com.nine.softimprints.core.contact.model.ModelContactSupport": "db2b06d483172f3a",
+        "com.nine.softimprints.core.contact.model.capture.ModelContactCapturePolicy": "b265e303b243ae2c",
+        "com.nine.softimprints.core.contact.model.snapshot.ModelContactSnapshotStore": "bc2b077f52925cde",
+        "com.nine.softimprints.core.track.EntityMotionTracker": "cf22626bcc4387af",
+        "com.nine.softimprints.core.track.ImprintEntityTracker$StampState": "4532ed539476e612",
+        "com.nine.softimprints.core.track.ImprintEntityTracker$StampTrigger": "9ab30df591e6bacd",
+        "com.nine.softimprints.core.track.MotionFrame": "cd25b64fe45ad85c"
+      }
+    }
+  },
+  "gacha-drawing": {
+    "mixins": [
+      "cobblegacha.MachineRendererPaintMixin"
+    ],
+    "tested": {
+      "cobbleserverutils": {
+        "com.cobbleserverutils.machine.client.MachineRenderer": "7d19be74f7694cda",
+        "com.cobbleserverutils.machine.client.MachineModel": "59f1c473b0464a04",
+        "com.cobbleserverutils.machine.client.MachineModel$Cube": "5aa780ddcdf67259",
+        "com.cobbleserverutils.machine.client.MachineModel$DrawCube": "692114c880293d6d",
+        "com.cobbleserverutils.machine.client.MachineModel$DrawFace": "595e4b9bf9f7e2ba",
+        "com.cobbleserverutils.machine.client.MachineModel$Face": "601bd2fbb8d0aea5"
+      },
+      "sodium": {
+        "net.caffeinemc.mods.sodium.mixin.core.render.immediate.consumer.BufferBuilderMixin": "a5fdc8720cc0038b",
+        "net.caffeinemc.mods.sodium.api.vertex.buffer.VertexBufferWriter": "abe7f73b45198bb6",
+        "net.caffeinemc.mods.sodium.client.render.vertex.buffer.BufferBuilderExtension": "4a38ebb5067a8bf1"
+      }
+    }
+  },
+  "built-models": {
+    "mixins": [
+      "modernfix.ModelBakeryMixin"
+    ],
+    "tested": {
+      "modernfix": {
+        "org.embeddedt.modernfix.common.mixin.perf.dynamic_resources.ModelBakeryMixin_NeoForge": "b4f9944c365c2073",
+        "org.embeddedt.modernfix.common.mixin.perf.dynamic_resources.ModelManagerMixin": "aa93dfdc999fca45",
+        "org.embeddedt.modernfix.common.mixin.perf.dynamic_resources.ModelBakerImplMixin_NeoForge": "4591ff6bf0bf7794",
+        "org.embeddedt.modernfix.common.mixin.perf.dynamic_resources.MinecraftMixin_ModelTicking": "ce61dc3f1335ef97",
+        "org.embeddedt.modernfix.duck.IExtendedModelBakery": "9376ff1479ac9572"
+      }
+    }
+  },
+  "voxy-stop": {
+    "mixins": [
+      "voxy.ModelBakerySubsystemMixin"
+    ],
+    "tested": {
+      "voxy": {
+        "me.cortex.voxy.client.core.model.ModelBakerySubsystem": "4359a44fa56579c5"
+      }
+    }
+  },
+  "moving-pictures": {
+    "mixins": [
+      "minecraft.TextureAtlasMixin",
+      "minecraft.NativeImageMixin"
+    ],
+    "tested": {
+      "minecraft": {
+        "com.mojang.blaze3d.platform.GlStateManager": "83c7dbeadfd3884f",
+        "com.mojang.blaze3d.platform.NativeImage": "bc646447dc1e7266",
+        "net.minecraft.client.renderer.texture.TextureAtlas": "9585230aac9b5231"
+      }
+    }
+  }
+}

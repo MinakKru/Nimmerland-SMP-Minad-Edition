@@ -1,0 +1,56 @@
+name: Report a problem
+description: The game does not start, a fix is off, or something looks wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. The page [Troubleshooting](https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/blob/main/docs/troubleshooting.md) has answers to the most common problems.
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod is it?
+      options:
+        - Startup Booster
+        - Client Performance Patch
+        - Both, or I am not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What did you do, what did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: without
+    attributes:
+      label: Is the problem also there without the mod?
+      options:
+        - No, only with it
+        - Yes, also without it
+        - I have not tried
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: The version of this mod (first line of its log, or the number of the release you downloaded), and of the modpack if you know it
+      placeholder: 0.4.0, modpack from 28 December 2026
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Your computer
+      description: Windows, Linux or macOS, your graphics card, and your launcher
+      placeholder: Windows 11, GeForce RTX 2070 Super, Prism Launcher
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        Drag the files from the folder "logs" of the game into this field: nimmerland-startup-booster.log and nimmerland-client-performance-patch.log, and latest.log if the game crashes or does not start.
+        If the game does not start at all, these files can be from the start before. Then paste the text from the log window of the launcher.
+        This page is public, and that text and latest.log can hold your player name and the addresses of servers. Remove them first if you do not want to show them.

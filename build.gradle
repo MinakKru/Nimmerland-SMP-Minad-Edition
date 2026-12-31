@@ -1,0 +1,25 @@
+// What both mods have in common. The rest is in the build file of each mod.
+subprojects {
+    apply plugin: 'java'
+    java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+    // The log and the settings. Each JAR gets a copy, because each mod also has to work without the other one.
+    sourceSets.main.java.srcDir rootProject.file('shared/src')
+
+    jar {
+        // Without the version in the name, the Java argument and the links stay the same after an update.
+        archiveFileName = "nimmerland-${project.name}.jar"
+        manifest.attributes('Implementation-Version': project.version)
+        from(rootProject.file('LICENSE')) {
+            into 'META-INF'
+            rename { "LICENSE-nimmerland-${project.name}" }
+        }
+        // The same sources always give the same file.
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+
+    // The tests are small programs without JUnit. Gradle 9 would call that an error.
+    tasks.named('test') { enabled = false }
+}

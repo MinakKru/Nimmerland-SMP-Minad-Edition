@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 328" width="760" height="328" role="img" aria-label="Where the time goes. Default modpack: 116 s. Startup Booster: 100 s. Both mods + recommended settings: 70 s." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="8.0" y="24.0" fill="#f0f6fc" font-size="19" font-weight="600" text-anchor="start">Where the time goes</text>
+<text x="8.0" y="47.0" fill="#9198a1" font-size="15" font-weight="400" text-anchor="start">Average of 3 starts, split into the stages of the start.</text>
+<rect x="8.0" y="66" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="26.0" y="77.0" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Find and link mods</text>
+<rect x="174.2" y="66" width="12" height="12" rx="3" fill="#e76624"/>
+<text x="192.2" y="77.0" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Start Minecraft</text>
+<rect x="308.6" y="66" width="12" height="12" rx="3" fill="#00a888"/>
+<text x="326.6" y="77.0" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Set up mods</text>
+<rect x="430.7" y="66" width="12" height="12" rx="3" fill="#d28e05"/>
+<text x="448.7" y="77.0" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Load models and textures</text>
+<path d="M8.0 104V302" stroke="#30363d"/>
+<text x="8.0" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="start">0</text>
+<path d="M104.9 104V302" stroke="#30363d"/>
+<text x="104.9" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">20 s</text>
+<path d="M201.7 104V302" stroke="#30363d"/>
+<text x="201.7" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">40 s</text>
+<path d="M298.6 104V302" stroke="#30363d"/>
+<text x="298.6" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">60 s</text>
+<path d="M395.4 104V302" stroke="#30363d"/>
+<text x="395.4" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">80 s</text>
+<path d="M492.3 104V302" stroke="#30363d"/>
+<text x="492.3" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">100 s</text>
+<path d="M589.1 104V302" stroke="#30363d"/>
+<text x="589.1" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">120 s</text>
+<path d="M686.0 104V302" stroke="#30363d"/>
+<text x="686.0" y="320.0" fill="#9198a1" font-size="13" font-weight="400" text-anchor="middle">140 s</text>
+<rect x="8" y="106" width="128" height="20" fill="#0d1117"/>
+<text x="8.0" y="121.0" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="start">Default modpack</text>
+<path fill="#338ced" d="M8.0 130h137.5q0 0 0 0v28q0 0 -0 0h-137.5z"/>
+<text x="16.0" y="149.0" fill="#ffffff" font-size="14" font-weight="600" text-anchor="start">28.8 s</text>
+<path fill="#e76624" d="M147.5 130h81.9q0 0 0 0v28q0 0 -0 0h-81.9z"/>
+<text x="155.5" y="149.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">17.3 s</text>
+<path fill="#00a888" d="M231.4 130h83.4q0 0 0 0v28q0 0 -0 0h-83.4z"/>
+<text x="239.4" y="149.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">17.6 s</text>
+<path fill="#d28e05" d="M316.8 130h250.6q4 0 4 4v20q0 4 -4 4h-250.6z"/>
+<text x="324.8" y="149.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">52.6 s</text>
+<rect x="578.4" y="134.0" width="66" height="21" fill="#0d1117"/>
+<text x="581.4" y="150.0" fill="#f0f6fc" font-size="17" font-weight="600" text-anchor="start">116.3 s</text>
+<rect x="8" y="172" width="115" height="20" fill="#0d1117"/>
+<text x="8.0" y="187.0" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="start">Startup Booster</text>
+<path fill="#338ced" d="M8.0 196h71.6q0 0 0 0v28q0 0 -0 0h-71.6z"/>
+<text x="16.0" y="215.0" fill="#ffffff" font-size="14" font-weight="600" text-anchor="start">15.2 s</text>
+<path fill="#e76624" d="M81.6 196h75.5q0 0 0 0v28q0 0 -0 0h-75.5z"/>
+<text x="89.6" y="215.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">16.0 s</text>
+<path fill="#00a888" d="M159.1 196h83.1q0 0 0 0v28q0 0 -0 0h-83.1z"/>
+<text x="167.1" y="215.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">17.6 s</text>
+<path fill="#d28e05" d="M244.2 196h244.0q4 0 4 4v20q0 4 -4 4h-244.0z"/>
+<text x="252.2" y="215.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">51.2 s</text>
+<rect x="499.1" y="200.0" width="66" height="21" fill="#0d1117"/>
+<text x="502.1" y="216.0" fill="#f0f6fc" font-size="17" font-weight="600" text-anchor="start">100.0 s</text>
+<rect x="8" y="238" width="261" height="20" fill="#0d1117"/>
+<text x="8.0" y="253.0" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="start">Both mods + recommended settings</text>
+<path fill="#338ced" d="M8.0 262h67.9q0 0 0 0v28q0 0 -0 0h-67.9z"/>
+<text x="16.0" y="281.0" fill="#ffffff" font-size="14" font-weight="600" text-anchor="start">14.4 s</text>
+<path fill="#e76624" d="M77.9 262h73.2q0 0 0 0v28q0 0 -0 0h-73.2z"/>
+<text x="85.9" y="281.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">15.5 s</text>
+<path fill="#00a888" d="M153.1 262h77.6q0 0 0 0v28q0 0 -0 0h-77.6z"/>
+<text x="161.1" y="281.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">16.4 s</text>
+<path fill="#d28e05" d="M232.7 262h110.6q4 0 4 4v20q0 4 -4 4h-110.6z"/>
+<text x="240.7" y="281.0" fill="#0b0b0b" font-size="14" font-weight="600" text-anchor="start">23.7 s</text>
+<rect x="354.3" y="266.0" width="57" height="21" fill="#0d1117"/>
+<text x="357.3" y="282.0" fill="#f0f6fc" font-size="17" font-weight="600" text-anchor="start">70.1 s</text>
+</svg>

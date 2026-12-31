@@ -1,0 +1,32 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "nimmerland.clientperformance.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "nimmerland.clientperformance.PatchPlugin",
+  "client": [
+    "cobblegacha.MachineRendererPaintMixin",
+    "cobblemon.MoLangExtensionsKtMixin",
+    "cobblemon.ModelPartTransformationMixin",
+    "cobblemon.PosableStateMixin",
+    "cobblemon.StringHolderMixin",
+    "cobblemon.VaryingRenderableResolverMixin",
+    "minecraft.ModelPartCubeMixin",
+    "minecraft.NativeImageMixin",
+    "minecraft.TextureAtlasMixin",
+    "modernfix.ModelBakeryMixin",
+    "softimprints.ConfigValueMixin",
+    "softimprints.FirstPersonContactCapturerGroundMixin",
+    "softimprints.FirstPersonContactCapturerMixin",
+    "softimprints.ModelContactAreaAdapterBoxesMixin",
+    "softimprints.ModelContactAreaAdapterGroundMixin",
+    "softimprints.ModelContactAreaAdapterSearchMixin",
+    "softimprints.ModelContactCaptureSessionMixin",
+    "softimprints.ModelContactMeshVertexConsumerMixin",
+    "softimprints.ModelContactSnapshotCacheMixin",
+    "softimprints.ModelContactSnapshotMixin",
+    "voxy.ModelBakerySubsystemMixin"
+  ],
+  "mixinextras": { "minVersion": "0.5.0" },
+  "injectors": { "defaultRequire": 0 }
+}

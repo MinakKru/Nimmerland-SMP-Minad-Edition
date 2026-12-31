@@ -1,0 +1,62 @@
+// The classes are changed with the copy of ASM that Java 21 brings along, so the finished JAR needs no library.
+compileJava.options.compilerArgs += ['--add-exports', 'java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED']
+
+jar {
+    manifest.attributes(
+        'Premain-Class': 'nimmerland.startupbooster.Agent',
+        'Can-Retransform-Classes': 'true',
+        'Implementation-Title': 'Nimmerland SMP - Startup Booster')
+}
+
+// Starts small programs with and without the finished JAR and compares what they print.
+def agentTest = tasks.register('agentTest', JavaExec) {
+    dependsOn jar
+    classpath = sourceSets.test.output + files(jar)
+    mainClass = 'nimmerland.startupbooster.StartupBoosterTest'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+    args jar.archiveFile.get().asFile
+    workingDir = temporaryDir
+}
+tasks.named('check') { dependsOn agentTest }
+
+// The same for the classes of Roxy, Connector, Mixin and the loader. Needs the JARs of Roxy and Connector in libs/.
+repositories {
+    maven { url = 'https://maven.neoforged.net/releases' }
+    maven { url = 'https://libraries.minecraft.net' }
+    mavenCentral()
+}
+configurations {
+    game {
+        // What Minecraft 1.21.1 and NeoForge 21.1.269 bring along. The loader alone asks for older versions.
+        resolutionStrategy.force(
+            'com.electronwill.night-config:core:3.8.3',
+            'com.electronwill.night-config:toml:3.8.3',
+            'com.google.code.gson:gson:2.10.1',
+            'com.google.guava:guava:32.1.2-jre',
+            'com.mojang:logging:1.2.7',
+            'commons-io:commons-io:2.15.1',
+            'cpw.mods:modlauncher:11.0.5',
+            'cpw.mods:securejarhandler:3.0.8',
+            'net.fabricmc:sponge-mixin:0.16.4+mixin.0.8.7',
+            'org.apache.commons:commons-lang3:3.14.0',
+            'org.ow2.asm:asm:9.10.1',
+            'org.ow2.asm:asm-analysis:9.10.1',
+            'org.ow2.asm:asm-commons:9.10.1',
+            'org.ow2.asm:asm-tree:9.10.1',
+            'org.ow2.asm:asm-util:9.10.1',
+            'org.slf4j:slf4j-api:2.0.9')
+    }
+}
+dependencies {
+    game 'net.neoforged.fancymodloader:loader:4.0.46'
+    game 'org.ow2.asm:asm-util:9.10.1'
+    game fileTree('libs') { include '*.jar' }
+}
+tasks.register('gameClassesTest', JavaExec) {
+    dependsOn jar
+    classpath = sourceSets.test.output + files(jar)
+    mainClass = 'nimmerland.startupbooster.StartupBoosterTest'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+    workingDir = temporaryDir
+    doFirst { args jar.archiveFile.get().asFile, configurations.game.asPath }
+}

@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL="https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/issues"
+
+[[mods]]
+modId="nimmerland_client_performance_patch"
+version="${version}"
+displayName="Nimmerland SMP - Client Performance Patch"
+displayURL="https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition"
+authors="MinakKru"
+description='''
+Smoother play with the Nimmerland SMP modpack: more frames per second, most of all with many Pokémon around you, and fewer standstills.
+
+It only saves work. What the game shows and does stays the same. Each fix has a switch in config/nimmerland-client-performance-patch.properties.
+'''
+
+# There is no dependency on purpose. In a game that does not fit, the fixes stay off, and the game starts all the same.
+[[mixins]]
+config="nimmerland_client_performance_patch.mixins.json"

@@ -1,0 +1,45 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+neoForge { version = '21.1.265' }
+
+// The mods whose code the fixes use. AGENTS.md in the main folder lists them. None of them goes into the finished JAR.
+def otherMods = fileTree('libs') { include '*.jar' }
+dependencies { compileOnly otherMods }
+compileJava {
+    doFirst {
+        if (otherMods.empty) {
+            throw new GradleException('client-performance-patch/libs is empty. ' +
+                    'AGENTS.md lists the JARs that belong there, under "Build and tests".')
+        }
+    }
+}
+
+jar { manifest.attributes('Implementation-Title': 'Nimmerland SMP - Client Performance Patch') }
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+// Makes sure that the list of fixes, the list for Mixin, the classes and the switches fit each other, and that the
+// mod stays off where it does not belong.
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+def fixListTest = tasks.register('fixListTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'nimmerland.clientperformance.FixListTest'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+    args sourceSets.main.java.classesDirectory.get().asFile
+    // Minecraft's settings for its log make a folder logs/ where a program starts.
+    workingDir = temporaryDir
+}
+// Keeps Java busy and looks how it has compiled the methods.
+def lightCompileTest = tasks.register('lightCompileTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output
+    mainClass = 'nimmerland.clientperformance.LightCompileTest'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+    workingDir = temporaryDir
+}
+tasks.named('check') { dependsOn fixListTest, lightCompileTest }

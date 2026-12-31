@@ -1,0 +1,10 @@
+name: Suggest something
+description: An idea for one of the mods, or something in the modpack that is slow
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+      description: If something is slow, say when and where it happens, for example near which blocks or creatures
+    validations:
+      required: true
