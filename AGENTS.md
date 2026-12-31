@@ -89,7 +89,7 @@ What these tests cover, and what only the game can show, is in the `MAINTAINING.
 1. Give it a folder of its own next to the others, and add it to `settings.gradle`. It gets the version and the shared code by itself.
 2. Name it `nimmerland-…` in the same way as the others.
 3. Add a `README.md` for players and a `MAINTAINING.md`, in the same order as in the other folders.
-4. Add it to the README (the table "The mods", "Install" and "Compatibility"), to [docs/install.md](docs/install.md) and [docs/troubleshooting.md](docs/troubleshooting.md), to the form for problems in `.github/ISSUE_TEMPLATE`, to the changelog, and to the table "Where things are" above.
+4. Add it to the README (under "The mods", "Install" and "Compatibility"), to [docs/install.md](docs/install.md) and [docs/troubleshooting.md](docs/troubleshooting.md), to the form for problems in `.github/ISSUE_TEMPLATE`, to the changelog, and to the table "Where things are" above.
 
 ## Release
 
