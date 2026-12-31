@@ -77,13 +77,27 @@ Good to know about Prism Launcher:
 
 These three settings belong to Java and to ModernFix, which is already in the modpack. They go into the Java arguments too. Each one works on its own, also without these mods, and none of them is required.
 
-| Setting | Goes with | Effect | Good to know |
-|---|---|---|---|
-| `-Dmodernfix.config.mixin.perf.dynamic_resources=true` | Startup Booster | Loads models when they are first needed, not all at the start. This saves the most time of all. | Best together with the Client Performance Patch. Without it, ModernFix makes some models, such as those of Poké Balls, again for every frame. The setting is off by default in ModernFix, because it does not fit every mod. If models are missing or purple and black, remove it. |
-| `-Dmodernfix.config.mixin.perf.lazy_search_tree_registry=false` | Client Performance Patch | Prevents a freeze of more than a second at the first search in the recipe book. | |
-| `-XX:ReservedCodeCacheSize=512m` | Client Performance Patch | Gives Java more room for compiled code, which avoids some short stutters. | This is not the memory of the game. |
+**1. For a faster start.** Models are loaded when they are first needed, not all at the start. This saves the most time of all.
 
-If you use only the Client Performance Patch, the line for its two settings is:
+```
+-Dmodernfix.config.mixin.perf.dynamic_resources=true
+```
+
+It is best together with the Client Performance Patch. Without it, ModernFix makes some models, such as those of Poké Balls, again for every frame. The setting is off by default in ModernFix, because it does not fit every mod. If models are missing or purple and black, remove it.
+
+**2. For the recipe book.** This prevents a freeze of more than a second at the first search in it.
+
+```
+-Dmodernfix.config.mixin.perf.lazy_search_tree_registry=false
+```
+
+**3. For fewer short stutters.** Java gets more room for compiled code. This is not the memory of the game.
+
+```
+-XX:ReservedCodeCacheSize=512m
+```
+
+If you use only the Client Performance Patch, take the last two. In one line:
 
 ```
 -Dmodernfix.config.mixin.perf.lazy_search_tree_registry=false -XX:ReservedCodeCacheSize=512m

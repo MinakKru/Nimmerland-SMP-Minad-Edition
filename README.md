@@ -31,8 +31,8 @@ They are only for players, and the server does not need them. They do not change
 
 | | What it does | In numbers | Download |
 |---|---|---|---|
-| **[Nimmerland SMP -<br>Startup Booster](startup-booster)** | **The game starts faster.** It speeds up five slow steps between launching the game and the title screen. | Title screen after 100 instead of 116 seconds | [**Startup Booster**](https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/releases/latest/download/nimmerland-startup-booster.jar)<br>goes **next to** the folder `mods` |
-| **[Nimmerland SMP -<br>Client Performance Patch](client-performance-patch)** | **The game runs smoother.** It has thirteen fixes for Pokémon, footprints, gacha machines, animated blocks and more. | 43 instead of 25 frames per second with 60 Pokémon around you | [**Client Performance Patch**](https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/releases/latest/download/nimmerland-client-performance-patch.jar)<br>goes **into** the folder `mods` |
+| **[Nimmerland&nbsp;SMP&nbsp;-<br>Startup&nbsp;Booster](startup-booster)** | **The game starts faster.** It speeds up five slow steps between launching the game and the title screen. | Title screen after 100 instead of 116 seconds | [**Download**](https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/releases/latest/download/nimmerland-startup-booster.jar)<br>goes **next to** the folder `mods` |
+| **[Nimmerland&nbsp;SMP&nbsp;-<br>Client&nbsp;Performance&nbsp;Patch](client-performance-patch)** | **The game runs smoother.** It has thirteen fixes for Pokémon, footprints, gacha machines, animated blocks and more. | 43 instead of 25 frames per second with 60 Pokémon around you | [**Download**](https://github.com/MinakKru/Nimmerland-SMP-Minad-Edition/releases/latest/download/nimmerland-client-performance-patch.jar)<br>goes **into** the folder `mods` |
 
 **Which one should you take?** For the best result, take both. If you do not want to touch the Java arguments, take only the Client Performance Patch.
 
